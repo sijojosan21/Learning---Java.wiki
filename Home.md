@@ -1,1 +1,1 @@
-Welcome to the learning wiki!
+Lets Learn Java.
