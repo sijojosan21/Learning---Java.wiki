@@ -37,3 +37,18 @@
 ## **char** ##
   * 16-bit Unicode character
   * '\u0000' (or 0) to '\uffff' (or 65,535 inclusive)
+
+
+
+## **Single Precision** ##
+
+The IEEE single precision floating point standard representation requires a 32 bit word, which may be represented as numbered from 0 to 31, left to right.
+
+The first bit is the sign bit, S.
+
+The next eight bits are the exponent bits, 'E'.
+
+The final 23 bits are the fraction 'F'.
+
+S EEEEEEEE FFFFFFFFFFFFFFFFFFFFFFF<br>
+0 1&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 8 9&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 31
